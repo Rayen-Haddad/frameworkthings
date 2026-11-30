@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Plus - Contact</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation bar -->
+    <nav class="navbar navbar-expand navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Food Plus</a>
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <h1 class="section-title text-center mb-4">Contact Us</h1>
+
+        <div class="row">
+            <!-- Opening hours -->
+            <div class="col-12 col-md-5 mb-4">
+                <h3>Opening hours</h3>
+                <ul class="list-group">
+                    <li class="list-group-item">Monday - Friday: 11:00 - 23:00</li>
+                    <li class="list-group-item">Saturday: 11:00 - 00:00</li>
+                    <li class="list-group-item">Sunday: 12:00 - 22:00</li>
+                </ul>
+            </div>
+
+            <!-- Contact form -->
+            <div class="col-12 col-md-7">
+                <h3>Send a message</h3>
+                <form>
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Full name</label>
+                        <input type="text" class="form-control" id="name" placeholder="Your name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" placeholder="example@mail.com" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="subject" class="form-label">Subject</label>
+                        <select class="form-select" id="subject">
+                            <option>Reservation</option>
+                            <option>Question</option>
+                            <option>Feedback</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-warning w-100">Send</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center p-3">
+        &copy; 2026 Food Plus
+    </footer>
+
+</body>
+</html>
